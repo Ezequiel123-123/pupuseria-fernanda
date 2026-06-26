@@ -1,0 +1,78 @@
+export const defaultData = {
+  info: {
+    nombre: 'Pupusería Fernanda',
+    slogan: 'El auténtico sabor salvadoreño, hecho con amor y tradición',
+    telefonos: ['7293-4176', '7555-6123'],
+  },
+  horarios: [
+    {
+      dias: 'Lunes, Miércoles, Jueves, Viernes y Sábado',
+      turnos: [
+        { nombre: 'Mañana (Pupusas)', inicio: '6:00 am', fin: '9:45 am' },
+        { nombre: 'Mediodía (Almuerzo)', inicio: '11:45 am', fin: '1:00 pm' },
+        { nombre: 'Tarde/Noche (Pupusas)', inicio: '4:00 pm', fin: '9:00 pm' },
+      ],
+    },
+    {
+      dias: 'Domingo',
+      turnos: [
+        { nombre: 'Solo por la noche (Pupusas)', inicio: '4:00 pm', fin: '9:00 pm' },
+      ],
+    },
+    {
+      dias: 'Martes',
+      turnos: [],
+      cerrado: true,
+    },
+  ],
+  pupusas: [
+    { id: 1, nombre: 'Jalapeño c/queso', precio: 0.75, etiquetas: ['Picante'], disponible: true },
+    { id: 2, nombre: 'Ayote c/queso', precio: 0.75, etiquetas: ['Vegetariana'], disponible: true },
+    { id: 3, nombre: 'Loroco c/queso', precio: 0.75, etiquetas: ['Popular', 'Vegetariana'], disponible: true },
+    { id: 4, nombre: 'Espinaca c/queso', precio: 0.75, etiquetas: ['Saludable', 'Vegetariana'], disponible: true },
+    { id: 5, nombre: 'Chipilín c/queso', precio: 0.75, etiquetas: ['Tradicional'], disponible: true },
+    { id: 6, nombre: 'Ajo c/queso', precio: 0.75, etiquetas: [], disponible: true },
+    { id: 7, nombre: 'Chorizo c/queso', precio: 1.00, etiquetas: ['Popular'], disponible: true },
+    { id: 8, nombre: 'Pollo c/queso', precio: 1.00, etiquetas: [], disponible: true },
+    { id: 9, nombre: 'Revuelta', precio: 0.75, etiquetas: ['Clásica', 'Popular'], disponible: true },
+    { id: 10, nombre: 'Frijol c/queso', precio: 0.50, etiquetas: ['Clásica'], disponible: true },
+    { id: 11, nombre: 'Queso', precio: 0.50, etiquetas: ['Clásica', 'Vegetariana'], disponible: true },
+    { id: 12, nombre: 'Chicharrón c/queso', precio: 0.75, etiquetas: ['Tradicional', 'Popular'], disponible: true },
+    { id: 13, nombre: 'Hongo', precio: 1.00, etiquetas: ['Vegetariana', 'Especial'], disponible: true },
+  ],
+  desayunoCena: [
+    { id: 1, nombre: 'Desayuno Típico', descripcion: 'Huevos al gusto, plátano frito, frijoles, queso o crema, pan o tortilla', precio: 3.50, etiquetas: ['Completo'], disponible: true },
+    { id: 2, nombre: 'Cena Típica', descripcion: 'Huevos al gusto, plátano frito, frijoles, queso o crema, pan o tortilla', precio: 3.50, etiquetas: ['Completo'], disponible: true },
+  ],
+  almuerzo: [
+    { id: 1, nombre: 'Pollo encebollado', descripcion: 'Pollo a la plancha con cebolla, ensalada, arroz y tortillas', precio: 4.00, etiquetas: ['Popular'], disponible: true },
+    { id: 2, nombre: 'Carne asada', descripcion: 'Carne de res asada con ensalada, arroz, frijoles y tortillas', precio: 4.50, etiquetas: ['Especial'], disponible: true },
+    { id: 3, nombre: 'Pechuga a la plancha', descripcion: 'Pechuga de pollo con vegetales, arroz y tortillas', precio: 4.00, etiquetas: ['Saludable'], disponible: true },
+  ],
+  bebidas: [
+    { id: 1, nombre: 'Coca-Cola', precio: 1.00, etiquetas: ['Fría', 'Soda'], disponible: true },
+    { id: 2, nombre: 'Pepsi', precio: 1.00, etiquetas: ['Fría', 'Soda'], disponible: true },
+    { id: 3, nombre: 'Jugo de Naranja', precio: 1.50, etiquetas: ['Fría', 'Natural'], disponible: true },
+    { id: 4, nombre: 'Jugo de Piña', precio: 1.50, etiquetas: ['Fría', 'Natural'], disponible: true },
+    { id: 5, nombre: 'Café negro', precio: 0.75, etiquetas: ['Caliente'], disponible: true },
+    { id: 6, nombre: 'Café con leche', precio: 1.00, etiquetas: ['Caliente'], disponible: true },
+    { id: 7, nombre: 'Chocolate caliente', precio: 1.25, etiquetas: ['Caliente'], disponible: true },
+    { id: 8, nombre: 'Horchata', precio: 1.25, etiquetas: ['Fría', 'Tradicional'], disponible: true },
+    { id: 9, nombre: 'Agua', precio: 0.50, etiquetas: ['Fría'], disponible: true },
+  ],
+  etiquetasDisponibles: [
+    'Popular',
+    'Clásica',
+    'Vegetariana',
+    'Picante',
+    'Tradicional',
+    'Saludable',
+    'Especial',
+    'Nuevo',
+    'Fría',
+    'Caliente',
+    'Soda',
+    'Natural',
+    'Completo',
+  ],
+};
